@@ -76,7 +76,7 @@ src/
   components/            Header, Footer, ThemeToggle, SectionHeading, Markdown,
                          ResumeViewer (client, pdf.js), TwinChat, HeroAsk, FitCheck
 public/
-  Jack-Etzion-v25p.pdf   Current resume, served inline (header set in next.config.ts)
+  Jack_Etzion_v25p.pdf   Current resume, served inline (header set in next.config.ts)
   Jack.png               Transparent-background portrait (site.photo)
   pdf.worker.min.mjs     Vendored pdf.js worker (ignored by ESLint)
 ```

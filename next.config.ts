@@ -4,7 +4,7 @@ const nextConfig: NextConfig = {
   async headers() {
     return [
       {
-        source: "/Jack-Etzion-v25p.pdf",
+        source: "/Jack_Etzion_v25p.pdf",
         headers: [
           {
             key: "Content-Disposition",
