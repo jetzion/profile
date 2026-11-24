@@ -75,7 +75,7 @@ export const about = {
 export const stats = [
   { value: "10+", label: "Years of digital product leadership" },
   { value: "$200M+", label: "Net-new business originated across roles" },
-  { value: "2×", label: "Reduction in clinical charting time at Forta" },
+  { value: "50%+", label: "Shorter engineering cycle times at Forta" },
   { value: "40→75%", label: "U.S. imaging market share gained at Fujifilm" },
 ];
 
@@ -91,7 +91,7 @@ export const journey = [
       "End-to-end product leadership for a custom EMR and AI workflow platform that supports clinicians and families of autistic children.",
     highlights: [
       "Drove discovery, roadmap, and execution with engineering, clinical, and UX partners in Agile delivery.",
-      "Cut administrative charting time by 2× and grew platform active users by more than 20%.",
+      "Delivered 2–3 major releases a year plus weekly updates, trained clinical teams on each, and contributed to 20%+ growth in active platform users.",
       "Turned complex clinical workflows into epics and stories, using AI development tooling to reduce engineering cycle time by over 50%.",
     ],
   },
@@ -211,7 +211,7 @@ export const projects = [
     blurb:
       "A purpose-built electronic medical record and AI workflow layer for clinicians and families in autism care — designed to collapse charting burden without losing clinical fidelity.",
     impact: [
-      "2× faster administrative charting",
+      "2–3 major releases a year",
       "20%+ lift in active platform users",
       "50%+ shorter engineering cycle times",
     ],
