@@ -76,14 +76,14 @@ src/
   components/            Header, Footer, ThemeToggle, SectionHeading, Markdown,
                          ResumeViewer (client, pdf.js), TwinChat, HeroAsk, FitCheck
 public/
-  Jack_Etzion_v25p.pdf   Current resume, served inline (header set in next.config.ts)
+  Jack_Etzion_v26p.pdf   Current resume, served inline (header set in next.config.ts)
   Jack.png               Transparent-background portrait (site.photo)
   pdf.worker.min.mjs     Vendored pdf.js worker (ignored by ESLint)
 ```
 
 Root-level `Jack Etzion 2025 v23p.pdf` and `Profile.pdf` are source documents
 (resume, LinkedIn export) that `site.ts` content was derived from. The live
-resume is v25p (adds the website, "10+ years"); site copy matches it.
+resume is v26p (root `Jack Etzion v26p.pdf`); site copy was written against v25p.
 
 ## Key behavior
 
