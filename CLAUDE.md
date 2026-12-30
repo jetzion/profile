@@ -7,7 +7,7 @@ Twin" chat that answers questions about his career in the first person.
 
 ## Stack
 
-- Next.js 16.4 (App Router, Turbopack, `cacheComponents`, `partialPrefetching`)
+- Next.js 16.5 (App Router, Turbopack, `cacheComponents`, `partialPrefetching`)
 - React 19.3, TypeScript (strict), path alias `@/*` -> `src/*`
 - Tailwind CSS v4 via `@tailwindcss/turbopack` (no `tailwind.config`; theme lives in `globals.css`)
 - `pdfjs-dist` for the in-page resume viewer, `react-markdown` for Twin replies
