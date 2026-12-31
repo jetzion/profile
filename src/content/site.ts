@@ -274,6 +274,66 @@ export const projects = [
     ],
   },
   {
+    slug: "ai-training-planner",
+    title: "AI Training Planner",
+    client: "Cruise-fleet training",
+    year: "2026",
+    domain: "AI planning",
+    status: "live" as const,
+    blurb:
+      "An AI planning web app that turns ship itineraries, trainer availability, and travel costs into a full monthly training schedule, with planners approving every change.",
+    impact: [
+      "Monthly planning cut from hours to 5 minutes",
+      "Training coverage for every key ship",
+      "Trainer travel planned with cost in mind",
+    ],
+    tags: ["AI", "Scheduling", "Web app"],
+    body: [
+      "Planning the monthly cruise-fleet training schedule took hours of cross-referencing spreadsheets. I built a web app that weighs sailing dates, ports, trainer locations and commitments, travel costs, and remote or in-person options, then proposes a full schedule.",
+      "Planners refine the proposal with plain-language instructions, and nothing changes until they approve it.",
+    ],
+  },
+  {
+    slug: "popup-book-collection",
+    title: "Popup Book Collection web app & CMS",
+    client: "Popup Book Collection",
+    year: "2026",
+    domain: "Web app / CMS",
+    status: "live" as const,
+    blurb:
+      "A dated collection website rebuilt as a modern web app with a full CMS and an AI research agent that drafts book entries for review.",
+    impact: [
+      "50% less time to update book information",
+      "Entries edited without touching code",
+      "AI-drafted content, reviewed before publishing",
+    ],
+    tags: ["AI agent", "CMS", "Web app"],
+    body: [
+      "The collection lived on a dated website where every update was slow and manual, and every entry had to be researched by hand. I rebuilt it so the collection is easy to browse and entries can be edited without touching code.",
+      "I also built an AI research agent that gathers details for each book and drafts its content for review before it is published.",
+    ],
+  },
+  {
+    slug: "goal-target-cloning",
+    title: "Goal & Target Cloning",
+    client: "Forta Health",
+    year: "Prototype",
+    domain: "ABA EMR",
+    status: "prototype" as const,
+    blurb:
+      "A live, one-click “clone goal/targets” prototype that replaces copying and pasting treatment-plan goals between browser tabs.",
+    impact: [
+      "About 30 minutes to about 2 minutes per treatment plan",
+      "Time given back to therapy",
+      "No added HIPAA risk",
+    ],
+    tags: ["EMR", "Prototype", "UX"],
+    body: [
+      "Clinicians spent about 30 minutes per treatment plan copying and pasting goals between browser tabs. I designed and built a live prototype that clones goals and targets in one click.",
+      "It is built in Forta’s design system and gives that time back to therapy without adding HIPAA risk.",
+    ],
+  },
+  {
     slug: "retail-imaging-platform",
     title: "Retail imaging at national scale",
     client: "Rimage · Fujifilm",
@@ -342,6 +402,43 @@ We integrated AI features to recommend treatments, generate initial medical narr
 * Scheduling and onboarding for new clients
 
 Today, Forta Health’s EMR is a full end-to-end platform, tailored to our needs and scalable for growth. This experience taught me the importance of balancing speed with thoughtful design, and the value of stepping back to correct course when needed. Strategic product leadership isn’t just about moving fast—it’s knowing when to pause, challenge assumptions, and build for long-term success.`,
+  },
+  {
+    slug: "ai-training-planner",
+    client: "Cruise-fleet training",
+    title: "Planning a month of fleet training in 5 minutes",
+    body: `Planning the monthly cruise-fleet training schedule took hours of cross-referencing spreadsheets of ship itineraries, trainer availability, and travel costs.
+
+I built an AI planning web app that proposes a full schedule after weighing:
+
+* Sailing dates and ports
+* Trainer locations and commitments
+* Travel costs
+* Remote vs. in-person options
+
+Planners can refine the schedule with plain-language instructions, and nothing changes until they approve it.
+
+Monthly planning dropped from hours to 5 minutes, every key ship gets training coverage, and trainer travel is planned with cost in mind.`,
+  },
+  {
+    slug: "popup-book-collection",
+    client: "Popup Book Collection",
+    title: "A modern home for a pop-up book collection, with an AI researcher",
+    body: `A pop-up book collection lived on a dated website, so adding and updating book information was slow and manual, and every entry had to be researched by hand.
+
+I rebuilt it as a modern web app with a full CMS, so the collection can be browsed easily and book entries edited without touching code. I also built an AI research agent that gathers details for each book and drafts its content for review before it’s published.
+
+The time to update book information dropped by 50%, and the collection now has a modern, easy-to-maintain home.`,
+  },
+  {
+    slug: "goal-target-cloning",
+    client: "Forta Health",
+    title: "One-click goal and target cloning (ABA EMR prototype)",
+    body: `Clinicians spent about 30 minutes per treatment plan copying and pasting goals between browser tabs.
+
+I designed and built a live, one-click “clone goal/targets” prototype in Forta’s design system, giving that time back to therapy without adding HIPAA risk.
+
+The prototype reduces the time clinicians spend copying and pasting from about 30 minutes per treatment plan to about 2 minutes.`,
   },
 ];
 
