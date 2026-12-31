@@ -49,7 +49,7 @@
   {
     "slug": "dna-lims",
     "title": "DNA lab operations platform",
-    "client": "Dascena",
+    "client": "Dascena - PM",
     "year": "2020 — 2022",
     "domain": "Diagnostics",
     "status": "live",
@@ -72,7 +72,7 @@
   {
     "slug": "enterprise-iot",
     "title": "Fortune 500 IoT & digital transformation",
-    "client": "Nerdery",
+    "client": "Nerdery - Account Executive",
     "year": "2014 — 2019",
     "domain": "Enterprise / IoT",
     "status": "live",
@@ -95,7 +95,7 @@
   {
     "slug": "ai-training-planner",
     "title": "AI Training Planner",
-    "client": "Cruise-fleet training",
+    "client": "Cruise-fleet Supplier - Developer",
     "year": "2026",
     "domain": "AI planning",
     "status": "live",
@@ -118,7 +118,7 @@
   {
     "slug": "popup-book-collection",
     "title": "Popup Book Collection web app & CMS",
-    "client": "Popup Book Collection",
+    "client": "Popup Book Collector - Developer",
     "year": "2026",
     "domain": "Web app / CMS",
     "status": "live",
@@ -141,7 +141,7 @@
   {
     "slug": "goal-target-cloning",
     "title": "Goal & Target Cloning",
-    "client": "Forta Health",
+    "client": "Forta Health - Project Manager",
     "year": "Prototype",
     "domain": "ABA EMR",
     "status": "prototype",
@@ -162,10 +162,10 @@
     ]
   },
   {
-    "slug": "retail-imaging-platform",
-    "title": "Retail imaging at national scale",
-    "client": "Rimage · Fujifilm",
-    "year": "1997 — 2014",
+    "slug": "iot-solutions",
+    "title": "IoT and other software solutions",
+    "client": "Nerdery - Account Executive",
+    "year": "2012— 2019",
     "domain": "Imaging / Retail",
     "status": "live",
     "blurb": "Kiosks, workflow servers, consumer software, and national-account programs that moved market share and created nine-figure revenue lines.",
@@ -182,29 +182,6 @@
     "body": [
       "At Fujifilm I built the technical marketing and product group that became a trusted advisor to key customers, and led development across kiosk interfaces, workflow servers, consumer software, and custom sites.",
       "At Rimage I opened and ran national accounts — Walmart, Sam’s Club, Costco, Best Buy — and treated product gaps as something to invent or source, not something to apologize for."
-    ]
-  },
-  {
-    "slug": "ateed-studio",
-    "title": "Ateed Tech studio",
-    "client": "Ateed Tech",
-    "year": "2019 — Present",
-    "domain": "Product studio",
-    "status": "live",
-    "blurb": "A founder-led practice for organizations that need a strategic technology partner: applications, enterprise systems, cloud, and AI with commercial accountability.",
-    "impact": [
-      "End-to-end delivery",
-      "AI-enabled builds",
-      "Long-horizon partnerships"
-    ],
-    "tags": [
-      "Studio",
-      "AI",
-      "Cloud"
-    ],
-    "body": [
-      "Ateed exists to close the gap between what a business needs to become and what a typical build shop will commit to. I lead the work as both product owner and operator.",
-      "The studio is also how I keep a live laboratory for agents, automation, and modern delivery — then put those tools in service of client outcomes."
     ]
   }
 ]
