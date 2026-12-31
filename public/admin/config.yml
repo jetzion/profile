@@ -1,0 +1,184 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms@^5/schema/sveltia-cms.json
+# Edit forms for src/content/*.json. Field names must match the JSON keys.
+backend:
+  name: github
+  repo: jetzion/profile
+  branch: main
+  auth_methods: [token]
+
+media_folder: public
+
+singletons:
+  - name: profile
+    label: Headline and contact
+    file: src/content/profile.json
+    fields:
+      - { name: title, label: Job title }
+      - { name: kicker, label: Focus areas, hint: Short line above your name }
+      - { name: headline, label: Headline, widget: text }
+      - { name: subhead, label: Intro, widget: text }
+      - { name: location, label: Location }
+      - { name: email, label: Email }
+      - { name: linkedin, label: LinkedIn URL }
+
+  - name: about
+    label: About
+    file: src/content/about.json
+    fields:
+      - { name: lead, label: Lead sentence }
+      - name: paragraphs
+        label: Paragraphs
+        label_singular: Paragraph
+        widget: list
+        field: { name: paragraph, label: Paragraph, widget: text }
+      - name: principles
+        label: Principles
+        label_singular: Principle
+        widget: list
+        collapsed: true
+        summary: "{{title}}"
+        fields:
+          - { name: title, label: Title }
+          - { name: body, label: Text, widget: text }
+      - name: skills
+        label: Skills
+        label_singular: Skill
+        widget: list
+        field: { name: skill, label: Skill }
+      - name: languages
+        label: Languages
+        label_singular: Language
+        widget: list
+        collapsed: true
+        summary: "{{name}} ({{level}})"
+        fields:
+          - { name: name, label: Language }
+          - { name: level, label: Level }
+      - name: certifications
+        label: Certifications
+        label_singular: Certification
+        widget: list
+        field: { name: certification, label: Certification }
+
+  - name: stats
+    label: Stats
+    file: src/content/stats.json
+    fields:
+      - name: stats
+        label: Stats
+        label_singular: Stat
+        widget: list
+        root: true
+        min: 1
+        summary: "{{value}} {{label}}"
+        fields:
+          - { name: value, label: Number, hint: "For example 10+ or $200M+" }
+          - { name: label, label: Description }
+
+  - name: journey
+    label: Journey
+    file: src/content/journey.json
+    fields:
+      - name: journey
+        label: Roles
+        label_singular: Role
+        widget: list
+        root: true
+        min: 1
+        collapsed: true
+        add_to_top: true
+        summary: "{{company}}: {{role}}"
+        fields:
+          - { name: id, label: ID, hint: "Short unique name, lowercase, no spaces", pattern: ["^[a-z0-9-]+$", "Use lowercase letters, numbers, and hyphens"] }
+          - { name: company, label: Company }
+          - { name: aka, label: Company note, required: false, hint: "Optional, for example a former name" }
+          - { name: role, label: Role }
+          - { name: period, label: Period }
+          - { name: location, label: Location }
+          - { name: summary, label: Summary, widget: text }
+          - name: highlights
+            label: Highlights
+            label_singular: Highlight
+            widget: list
+            field: { name: highlight, label: Highlight, widget: text }
+
+  - name: education
+    label: Education
+    file: src/content/education.json
+    fields:
+      - name: education
+        label: Education
+        label_singular: School
+        widget: list
+        root: true
+        min: 1
+        summary: "{{school}}"
+        fields:
+          - { name: school, label: School }
+          - { name: focus, label: Field of study }
+
+  - name: projects
+    label: Projects
+    file: src/content/projects.json
+    fields:
+      - name: projects
+        label: Projects
+        label_singular: Project
+        widget: list
+        root: true
+        min: 1
+        collapsed: true
+        summary: "{{title}} ({{client}})"
+        fields:
+          - { name: slug, label: Page address, hint: "The page is /projects/<address>. Changing it breaks existing links.", pattern: ["^[a-z0-9-]+$", "Use lowercase letters, numbers, and hyphens"] }
+          - { name: title, label: Title }
+          - { name: client, label: Client }
+          - { name: year, label: Year or period }
+          - { name: domain, label: Domain }
+          - { name: status, label: Status, widget: select, options: [live, prototype], hint: Not shown on the site }
+          - { name: blurb, label: Short description, widget: text }
+          - name: impact
+            label: Impact
+            label_singular: Result
+            widget: list
+            field: { name: result, label: Result }
+          - name: tags
+            label: Tags
+            label_singular: Tag
+            widget: list
+            field: { name: tag, label: Tag }
+          - name: body
+            label: Paragraphs
+            label_singular: Paragraph
+            widget: list
+            field: { name: paragraph, label: Paragraph, widget: text }
+
+  - name: case-studies
+    label: Case studies
+    file: src/content/case-studies.json
+    fields:
+      - name: caseStudies
+        label: Case studies
+        label_singular: Case study
+        widget: list
+        root: true
+        min: 1
+        collapsed: true
+        summary: "{{title}} ({{client}})"
+        fields:
+          - { name: slug, label: Project page address, hint: Must match the page address of a project, pattern: ["^[a-z0-9-]+$", "Use lowercase letters, numbers, and hyphens"] }
+          - { name: client, label: Client }
+          - { name: title, label: Title }
+          - { name: body, label: Story, widget: markdown, buttons: [bold, italic, link, bulleted-list, numbered-list], editor_components: [] }
+
+  - name: twin-starters
+    label: Twin starter questions
+    file: src/content/twin-starters.json
+    fields:
+      - name: twinStarters
+        label: Questions
+        label_singular: Question
+        widget: list
+        root: true
+        min: 1
+        field: { name: question, label: Question }

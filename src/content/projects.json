@@ -1,0 +1,210 @@
+[
+  {
+    "slug": "forta-emr-ai",
+    "title": "Autism care EMR & clinical AI",
+    "client": "Forta Health",
+    "year": "2021 — Present",
+    "domain": "Healthcare SaaS",
+    "status": "live",
+    "blurb": "A purpose-built electronic medical record and AI workflow layer for clinicians and families in autism care — designed to collapse charting burden without losing clinical fidelity.",
+    "impact": [
+      "2× faster administrative charting",
+      "20%+ lift in active platform users",
+      "50%+ shorter engineering cycle times"
+    ],
+    "tags": [
+      "EMR",
+      "Clinical AI",
+      "UX",
+      "Agile"
+    ],
+    "body": [
+      "The product problem was not “build an EMR.” It was to encode autism-care workflows so clinicians could document, coordinate, and act without fighting the system.",
+      "I led discovery through release: stakeholder mapping with clinical and family users, roadmap trade-offs against regulatory and delivery constraints, and a tight loop with engineering and UX. AI tooling was introduced not as theater but as a way to compress how the team specified and shipped work."
+    ]
+  },
+  {
+    "slug": "sepsis-ai",
+    "title": "Sepsis early-warning AI",
+    "client": "Dascena",
+    "year": "2020 — 2022",
+    "domain": "Clinical AI",
+    "status": "live",
+    "blurb": "Real-time physician alerting for sepsis risk in hospital settings — strategy, requirements, and delivery of a product that had to be fast, trusted, and operationally quiet.",
+    "impact": [
+      "10% faster early-intervention response",
+      "Hospital workflow fit",
+      "Physician-facing alerts"
+    ],
+    "tags": [
+      "AI/ML",
+      "Hospitals",
+      "Alerts"
+    ],
+    "body": [
+      "Sepsis products live or die on signal quality and the moment of interruption. I defined strategy and requirements for an alerting surface physicians would actually act on, coordinating internal teams, vendors, and clinical stakeholders.",
+      "Success was measured in response time, not model vanity metrics. The work sat at the uncomfortable junction of machine output, clinical protocol, and hospital operations."
+    ]
+  },
+  {
+    "slug": "dna-lims",
+    "title": "DNA lab operations platform",
+    "client": "Dascena",
+    "year": "2020 — 2022",
+    "domain": "Diagnostics",
+    "status": "live",
+    "blurb": "End-to-end LIMS for DNA lab management: sample flow, compliance, and throughput — shipped with HIPAA as a first-class constraint, not an afterthought.",
+    "impact": [
+      "25% fewer sample-processing bottlenecks",
+      "HIPAA-aligned operations",
+      "Vendor + lab orchestration"
+    ],
+    "tags": [
+      "LIMS",
+      "HIPAA",
+      "Operations"
+    ],
+    "body": [
+      "Lab software is a logistics product wearing a science costume. I managed the platform from planning through delivery, keeping sample processing, client requirements, and compliance in the same conversation.",
+      "The result was a system that reduced operational friction where it actually accumulated — at handoffs — rather than decorating the happy path."
+    ]
+  },
+  {
+    "slug": "enterprise-iot",
+    "title": "Fortune 500 IoT & digital transformation",
+    "client": "Nerdery",
+    "year": "2014 — 2019",
+    "domain": "Enterprise / IoT",
+    "status": "live",
+    "blurb": "Multi-year, multi-million-dollar programs across industrial manufacturing, aerospace, healthcare, and consumer — translating C-suite problems into architectures teams could build.",
+    "impact": [
+      "Multi-million $ services annually",
+      "Partners: Honeywell, Medtronic, Verizon, 3M, BCBS",
+      "IoT category leadership for the firm"
+    ],
+    "tags": [
+      "IoT",
+      "Discovery",
+      "Architecture"
+    ],
+    "body": [
+      "I ran the full arc: hunt, discover, specify, and retain. Technical feasibility studies and product discovery with Fortune 500 partners became software specifications, delivery roadmaps, and lasting accounts.",
+      "The craft was alignment — making sure the architecture served the client’s multi-year strategy instead of a slide that expired after the SOW was signed."
+    ]
+  },
+  {
+    "slug": "ai-training-planner",
+    "title": "AI Training Planner",
+    "client": "Cruise-fleet training",
+    "year": "2026",
+    "domain": "AI planning",
+    "status": "live",
+    "blurb": "An AI planning web app that turns ship itineraries, trainer availability, and travel costs into a full monthly training schedule, with planners approving every change.",
+    "impact": [
+      "Monthly planning cut from hours to 5 minutes",
+      "Training coverage for every key ship",
+      "Trainer travel planned with cost in mind"
+    ],
+    "tags": [
+      "AI",
+      "Scheduling",
+      "Web app"
+    ],
+    "body": [
+      "Planning the monthly cruise-fleet training schedule took hours of cross-referencing spreadsheets. I built a web app that weighs sailing dates, ports, trainer locations and commitments, travel costs, and remote or in-person options, then proposes a full schedule.",
+      "Planners refine the proposal with plain-language instructions, and nothing changes until they approve it."
+    ]
+  },
+  {
+    "slug": "popup-book-collection",
+    "title": "Popup Book Collection web app & CMS",
+    "client": "Popup Book Collection",
+    "year": "2026",
+    "domain": "Web app / CMS",
+    "status": "live",
+    "blurb": "A dated collection website rebuilt as a modern web app with a full CMS and an AI research agent that drafts book entries for review.",
+    "impact": [
+      "50% less time to update book information",
+      "Entries edited without touching code",
+      "AI-drafted content, reviewed before publishing"
+    ],
+    "tags": [
+      "AI agent",
+      "CMS",
+      "Web app"
+    ],
+    "body": [
+      "The collection lived on a dated website where every update was slow and manual, and every entry had to be researched by hand. I rebuilt it so the collection is easy to browse and entries can be edited without touching code.",
+      "I also built an AI research agent that gathers details for each book and drafts its content for review before it is published."
+    ]
+  },
+  {
+    "slug": "goal-target-cloning",
+    "title": "Goal & Target Cloning",
+    "client": "Forta Health",
+    "year": "Prototype",
+    "domain": "ABA EMR",
+    "status": "prototype",
+    "blurb": "A live, one-click “clone goal/targets” prototype that replaces copying and pasting treatment-plan goals between browser tabs.",
+    "impact": [
+      "About 30 minutes to about 2 minutes per treatment plan",
+      "Time given back to therapy",
+      "No added HIPAA risk"
+    ],
+    "tags": [
+      "EMR",
+      "Prototype",
+      "UX"
+    ],
+    "body": [
+      "Clinicians spent about 30 minutes per treatment plan copying and pasting goals between browser tabs. I designed and built a live prototype that clones goals and targets in one click.",
+      "It is built in Forta’s design system and gives that time back to therapy without adding HIPAA risk."
+    ]
+  },
+  {
+    "slug": "retail-imaging-platform",
+    "title": "Retail imaging at national scale",
+    "client": "Rimage · Fujifilm",
+    "year": "1997 — 2014",
+    "domain": "Imaging / Retail",
+    "status": "live",
+    "blurb": "Kiosks, workflow servers, consumer software, and national-account programs that moved market share and created nine-figure revenue lines.",
+    "impact": [
+      "U.S. share 40% → 75% (Fujifilm)",
+      "4,000+ retail installations (Rimage)",
+      "$150M–$200M+ net-new business"
+    ],
+    "tags": [
+      "Hardware + software",
+      "Channels",
+      "Product"
+    ],
+    "body": [
+      "At Fujifilm I built the technical marketing and product group that became a trusted advisor to key customers, and led development across kiosk interfaces, workflow servers, consumer software, and custom sites.",
+      "At Rimage I opened and ran national accounts — Walmart, Sam’s Club, Costco, Best Buy — and treated product gaps as something to invent or source, not something to apologize for."
+    ]
+  },
+  {
+    "slug": "ateed-studio",
+    "title": "Ateed Tech studio",
+    "client": "Ateed Tech",
+    "year": "2019 — Present",
+    "domain": "Product studio",
+    "status": "live",
+    "blurb": "A founder-led practice for organizations that need a strategic technology partner: applications, enterprise systems, cloud, and AI with commercial accountability.",
+    "impact": [
+      "End-to-end delivery",
+      "AI-enabled builds",
+      "Long-horizon partnerships"
+    ],
+    "tags": [
+      "Studio",
+      "AI",
+      "Cloud"
+    ],
+    "body": [
+      "Ateed exists to close the gap between what a business needs to become and what a typical build shop will commit to. I lead the work as both product owner and operator.",
+      "The studio is also how I keep a live laboratory for agents, automation, and modern delivery — then put those tools in service of client outcomes."
+    ]
+  }
+]

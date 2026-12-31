@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { ThemeToggle } from "@/components/ThemeToggle";
-import { nav, site } from "@/content/site";
+import { nav, site } from "@/content/identity";
 
 export function Header() {
   const pathname = usePathname();

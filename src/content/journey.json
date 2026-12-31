@@ -1,0 +1,98 @@
+[
+  {
+    "id": "forta",
+    "company": "Forta Health",
+    "aka": "Montera Health DBA Forta Health",
+    "role": "Product Manager",
+    "period": "2021 — Present",
+    "location": "Florida",
+    "summary": "End-to-end product leadership for a custom EMR and AI workflow platform that supports clinicians and families of autistic children.",
+    "highlights": [
+      "Drove discovery, roadmap, and execution with engineering, clinical, and UX partners in Agile delivery.",
+      "Cut administrative charting time by 2× and grew platform active users by more than 20%.",
+      "Turned complex clinical workflows into epics and stories, using AI development tooling to reduce engineering cycle time by over 50%."
+    ]
+  },
+  {
+    "id": "ateed",
+    "company": "Ateed Tech",
+    "aka": "Founder-led studio",
+    "role": "Founder & CEO",
+    "period": "2019 — Present",
+    "location": "Florida",
+    "summary": "Lead a team building end-to-end digital products — web, mobile, enterprise systems, cloud, and AI — as a strategic technology partner for clients who need more than a vendor.",
+    "highlights": [
+      "Own the full stack of client outcomes: product definition, architecture, delivery, and long-term partnership.",
+      "Stay current on agentic AI, automation, and cloud economics while remaining accountable to commercial results."
+    ]
+  },
+  {
+    "id": "dascena",
+    "company": "Dascena",
+    "aka": "Acquired, now DBA CirrusDx",
+    "role": "Product Manager",
+    "period": "2020 — 2022",
+    "location": "Florida",
+    "summary": "Owned strategy and delivery for an AI sepsis-alert platform and a HIPAA-compliant DNA lab management system.",
+    "highlights": [
+      "Defined requirements for real-time physician notifications that improved early intervention response by 10%.",
+      "Shipped a LIMS that reduced sample-processing bottlenecks by 25%.",
+      "Ran discovery and Agile execution across engineering pods, clinical stakeholders, and external vendors."
+    ]
+  },
+  {
+    "id": "obs",
+    "company": "Online Business Systems",
+    "aka": "",
+    "role": "Senior Director, Client Relationships",
+    "period": "2019 — 2020",
+    "location": "United States",
+    "summary": "Opened and advanced digital transformation, IoT, and cybersecurity work with enterprise clients — from C-level relationship through negotiation and delivery.",
+    "highlights": [
+      "Built a partner network around secure, business-aligned digital programs.",
+      "Primary focus on net-new IoT clients and consultative solution design."
+    ]
+  },
+  {
+    "id": "nerdery",
+    "company": "Nerdery",
+    "aka": "",
+    "role": "Strategic Account Executive",
+    "period": "2014 — 2019",
+    "location": "Greater Minneapolis–St. Paul",
+    "summary": "The product bridge between Fortune 500 leadership and engineering pods. Sold and delivered multi-million-dollar professional services with consistent year-over-year growth.",
+    "highlights": [
+      "Led discovery and technical feasibility for partners including Honeywell, Medtronic, Verizon, 3M, and Blue Cross Blue Shield.",
+      "Turned board-level problems into IoT specifications, architectures, and multi-year roadmaps.",
+      "Closed multi-year, multi-million-dollar industrial, aerospace, and consumer IoT programs."
+    ]
+  },
+  {
+    "id": "rimage",
+    "company": "Rimage / Qumu",
+    "aka": "Qumu Corporation, formerly Rimage",
+    "role": "Business Development Manager · Senior System Architect",
+    "period": "2005 — 2014",
+    "location": "Americas, Europe & Asia",
+    "summary": "National accounts, product expansion, and architectural design for tier-one retail and enterprise workflow systems.",
+    "highlights": [
+      "Grew installations from several hundred to more than four thousand at tier-one retailers.",
+      "Originated $150M–$200M+ in net-new business with Walmart, Sam’s Club, Costco, Best Buy, and peers.",
+      "Defined new products and third-party offerings against unique customer constraints."
+    ]
+  },
+  {
+    "id": "fujifilm",
+    "company": "FUJIFILM Holdings America",
+    "aka": "",
+    "role": "VP Product Development & Technical Marketing",
+    "period": "1997 — 2005",
+    "location": "United States",
+    "summary": "Founded the customer-facing technical group that made Fujifilm a consultative leader in digital imaging — kiosks, workflow servers, consumer software, and custom web.",
+    "highlights": [
+      "Grew U.S. market share from 40% to 75% over five years.",
+      "Led hardware and software product development that positioned Fujifilm as a kiosk leader.",
+      "Built the Digital Technology Advisory Group to feed client signal directly into feature priority."
+    ]
+  }
+]
