@@ -52,11 +52,11 @@ does not show up, restart the dev server. For final verification use
 
 ```
 src/
-  content/site.ts        Single source of truth for all copy and data:
-                         site (incl. site.url for OG/sitemap, resumeFile,
-                         photo), about, stats,
-                         journey, education, projects, caseStudies,
-                         twinStarters, nav
+  content/*.json         All editable copy: profile, about, stats, journey,
+                         education, projects, case-studies, twin-starters
+  content/identity.ts    site (profile.json + url, resumeFile, photo), nav,
+                         twinStarters; client components import from here
+  content/site.ts        Entry point for server code: re-exports everything
   lib/twin.ts            Twin + role-fit system prompts from site.ts; TWIN_MODELS
   lib/openrouter.ts      streamCompletion(): shared OpenRouter SSE proxy
   lib/stream.ts          streamTwin(): client-side SSE reader
@@ -76,6 +76,7 @@ src/
   components/            Header, Footer, ThemeToggle, SectionHeading, Markdown,
                          ResumeViewer (client, pdf.js), TwinChat, HeroAsk, FitCheck
 public/
+  admin/                 Sveltia CMS page and form config
   Jack-Etzion-v25p.pdf   Current resume, served inline (header set in next.config.ts)
   Jack.png               Transparent-background portrait (site.photo)
   pdf.worker.min.mjs     Vendored pdf.js worker (ignored by ESLint)
@@ -87,8 +88,14 @@ resume is v25p (adds the website, "10+ years"); site copy matches it.
 
 ## Key behavior
 
-- **Content changes go in `src/content/site.ts`.** Pages and the Twin system
-  prompt both read from it, so editing it updates the site and the Twin together.
+- **Content changes go in `src/content/*.json`**, by hand or at `/admin`. Pages
+  and the Twin system prompt both read them, so an edit updates both.
+- **CMS**: `public/admin/` holds Sveltia CMS (CDN script, `config.yml` forms).
+  `/admin` redirects to `/admin/index.html`. Sign-in is a GitHub token; saving
+  commits to `main`. Field names in `config.yml` must match the JSON keys; a new
+  key needs a field there to be editable.
+- **Client components** import from `@/content/identity`, never `@/content/site`,
+  which would put all the content in the browser bundle.
 - **Digital Twin**: `TwinChat` posts `{ messages }` to `/api/chat`. The route keeps
   the last 20 user/assistant turns (each <= 4000 chars), prepends the system
   prompt, and proxies the OpenRouter stream (`max_tokens: 1024`, `temperature: 0.4`).

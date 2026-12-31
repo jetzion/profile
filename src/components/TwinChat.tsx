@@ -4,7 +4,7 @@ import { FormEvent, useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { useSearchParams } from "next/navigation";
 import { Markdown } from "@/components/Markdown";
-import { site, twinStarters } from "@/content/site";
+import { site, twinStarters } from "@/content/identity";
 import { streamTwin } from "@/lib/stream";
 
 type Role = "user" | "assistant";

@@ -15,7 +15,14 @@ npm run build
 
 ## Edit content
 
-All copy and career data live in `src/content/site.ts`. Pages, share images, and
-the Twin's system prompt all read from it.
+Open `/admin` (Sveltia CMS) and sign in with a GitHub token that has read and
+write access to this repo's contents. Saving commits to `main`; the change is
+live after the next deploy. The repo is public, so saved text is too.
+
+To edit locally, run `npm run dev`, open `/admin` in Chrome, and choose
+"Work with Local Repository".
+
+The content is JSON in `src/content/`. Pages, share images, and the Twin's
+system prompt all read from it through `src/content/site.ts`.
 
 See `CLAUDE.md` for architecture and `tutorial.md` for a walkthrough.

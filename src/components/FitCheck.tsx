@@ -2,7 +2,7 @@
 
 import { FormEvent, useState } from "react";
 import { Markdown } from "@/components/Markdown";
-import { site } from "@/content/site";
+import { site } from "@/content/identity";
 import { streamTwin } from "@/lib/stream";
 
 /** Paste a job description, stream back a role-fit analysis, and print it. */

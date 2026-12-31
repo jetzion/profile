@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { site } from "@/content/site";
+import { site } from "@/content/identity";
 
 export function ResumeViewer() {
   const hostRef = useRef<HTMLDivElement>(null);

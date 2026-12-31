@@ -62,7 +62,7 @@ This is a **Next.js** personal site for Jack Etzion. It is a dark, editorial pro
 
 Shared chrome (header, footer, fonts, colors) wraps every page.
 
-Content was taken from LinkedIn (`Profile.pdf`) and the résumé (`Jack Etzion 2025 v23p.pdf`), then stored as structured data in `src/content/site.ts` so pages and the Twin share one source of truth.
+Content was taken from LinkedIn (`Profile.pdf`) and the résumé (`Jack Etzion 2025 v23p.pdf`), then stored as structured data in `src/content/*.json` (exported through `src/content/site.ts`) so pages and the Twin share one source of truth.
 
 ---
 
@@ -148,7 +148,7 @@ Site/
     │   ├── not-found.tsx
     │   └── api/chat/route.ts     # POST /api/chat
     ├── components/               # reusable UI
-    ├── content/site.ts           # all copy, jobs, projects, nav
+    ├── content/                  # all copy as JSON; site.ts exports it
     └── lib/twin.ts               # Digital Twin system prompt + model name
 ```
 
@@ -190,7 +190,7 @@ That is the “enterprise meets edgy” look: quiet luxury layout, one sharp acc
 
 ### Content as data
 
-`src/content/site.ts` exports objects and arrays: `site`, `about`, `stats`, `journey`, `projects`, `nav`. Pages import what they need. Change a job title once; Home, Journey, and the Twin all pick it up (the Twin via `buildTwinSystemPrompt()`).
+The copy lives in JSON files in `src/content/`, editable at `/admin`. `src/content/site.ts` exports it as objects and arrays: `site`, `about`, `stats`, `journey`, `projects`, `nav`. Pages import what they need. Change a job title once; Home, Journey, and the Twin all pick it up (the Twin via `buildTwinSystemPrompt()`).
 
 ---
 
@@ -314,7 +314,7 @@ export function buildTwinSystemPrompt() {
 }
 ```
 
-This is not “training a new model.” It is **prompting** an existing model with context on every request. If you update Forta’s blurb in `site.ts`, the Twin’s answers change on the next question.
+This is not “training a new model.” It is **prompting** an existing model with context on every request. If you update Forta’s blurb in `projects.json`, the Twin’s answers change on the next question.
 
 ### 3.7 Digital Twin — API route (the real backend)
 
@@ -423,7 +423,7 @@ site.ts  ──►  pages (About, Journey, Projects, Home, Portfolio)
                          TwinChat (browser)
 ```
 
-Jack edits copy in `site.ts`. Design lives in `globals.css` and Tailwind classes. Secrets live in `.env`. Interactive islands are small Client Components.
+Jack edits copy at `/admin`. Design lives in `globals.css` and Tailwind classes. Secrets live in `.env`. Interactive islands are small Client Components.
 
 ---
 
@@ -471,10 +471,10 @@ Honorable mentions (not in the top five, but real): prompt-injection (“ignore 
 
 ## What to read next (in this repo)
 
-1. `src/content/site.ts` — all of the words and structure  
+1. `src/content/` — all of the words and structure  
 2. `src/app/layout.tsx` — the shell  
 3. `src/app/page.tsx` — the homepage assembly  
 4. `src/app/api/chat/route.ts` — the backend  
 5. `src/components/TwinChat.tsx` — the frontend of the Twin  
 
-If you change copy, start in `site.ts`. If you change look and feel, start in `globals.css`. If you change how the Twin thinks, start in `lib/twin.ts`. If you change how the Twin is called, start in `api/chat/route.ts`.
+If you change copy, start at `/admin`. If you change look and feel, start in `globals.css`. If you change how the Twin thinks, start in `lib/twin.ts`. If you change how the Twin is called, start in `api/chat/route.ts`.

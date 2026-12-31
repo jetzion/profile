@@ -1,7 +1,10 @@
 # Bugs
 
-Test run: 2026-10-19. Lint, type check, production build, route checks, chat and
-fit API checks, and browser checks (Playwright + Chromium) against the production build.
+Test run: 2026-12-31 (Sveltia CMS). Lint, type check, production build, page text
+compared before and after the move to JSON (identical), and an edit saved in each
+CMS section through the local-repository mode (Playwright + Chrome). Saving to
+GitHub with a token has not been tested. Previous full run, including the chat
+and fit APIs: 2026-10-19.
 
 ## Open
 

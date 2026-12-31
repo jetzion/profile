@@ -1,0 +1,61 @@
+{
+  "lead": "Product leadership with an operator’s scar tissue.",
+  "paragraphs": [
+    "I am a product leader who spans strategy, architecture, and the commercial conversation. The through-line is consistent: take an ambiguous, high-stakes problem, translate it into a product the market will buy and the user will trust, then ship it with cross-functional teams who stay aligned under pressure.",
+    "Today I lead product for custom EMR with integrated AI tools at Forta Health, serving clinicians and families in autism care. Before that I owned AI clinical alerting and lab operations platforms at Dascena, and spent years as the product-and-commercial bridge for Fortune 500 digital transformation work.",
+    "I still run Ateed Tech as founder — a studio for web, mobile, cloud, and AI systems — because I like staying close to how software actually gets built. English and Hebrew native. Florida-based. Comfortable in the room with clinicians, engineers, and the C-suite."
+  ],
+  "principles": [
+    {
+      "title": "Advisor, not vendor",
+      "body": "Customers choose partners who sit in the problem with them. Consultative discovery is the product work."
+    },
+    {
+      "title": "Clinical gravity",
+      "body": "Healthcare products fail when they ignore workflow. Charting time, compliance, and trust are the real KPIs."
+    },
+    {
+      "title": "From concept to cash",
+      "body": "Roadmaps only matter if they ship, land, and create durable revenue. I have done all three, repeatedly."
+    }
+  ],
+  "skills": [
+    "Product discovery",
+    "Roadmapping",
+    "Agile / Scrum",
+    "User research",
+    "UX & wireframing",
+    "GTM strategy",
+    "Vendor management",
+    "Enterprise partnerships",
+    "Solution selling",
+    "HIPAA / regulatory",
+    "EMR / LIMS",
+    "Clinical AI",
+    "IoT & digital transformation",
+    "Figma",
+    "Jira / Confluence",
+    "Mixpanel / Amplitude",
+    "SQL",
+    "Python",
+    "n8n",
+    "JavaScript",
+    "Agentic development"
+  ],
+  "languages": [
+    {
+      "name": "English",
+      "level": "Native"
+    },
+    {
+      "name": "Hebrew",
+      "level": "Native"
+    }
+  ],
+  "certifications": [
+    "AWS TCO and Cloud Economics",
+    "AWS Business Professional",
+    "AI Builder: Agents, Voice Agents & Automations in n8n",
+    "HIPAA for Business Associates"
+  ]
+}

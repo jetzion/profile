@@ -2,7 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { FormEvent, useEffect, useState } from "react";
-import { twinStarters } from "@/content/site";
+import { twinStarters } from "@/content/identity";
 
 /** Hero input that hands a question to the Digital Twin page. */
 export function HeroAsk() {
